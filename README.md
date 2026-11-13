@@ -263,6 +263,21 @@ It then shifts the whole remaining schedule by that delay. If I report being
 two days late at a waypoint, every later ETA moves two days. If I skip
 reporting for a few days, the plan alone still gives a reasonable estimate.
 
+**How often to report.** The plan gives a dead-reckoning style estimate: position by
+time along the route. Because the forecast box has 8° to 10° of margin and covers three
+days ahead, an estimate that is a few hours off doesn't change the forecast. My routine:
+
+| Situation | What I send |
+|---|---|
+| Before departure | The passage plan (once) |
+| Normal passage, on schedule | Noon position once a day if convenient, at least every 2 to 3 days |
+| More than about 6 hours ahead of or behind the plan | A position report straight away |
+| Route changed (new port, weather diversion) | A **new passage plan**, not just a position |
+
+A position report only corrects the timing along the planned track. If the ship leaves
+that track, the forecast box must follow a new route, so a new plan is the right message.
+Each report is two lines and a few hundred bytes.
+
 **The forecast box.** Each day the program takes the estimated track for the
 next 72 hours, draws a box around it, and adds margin: 8° of latitude and 10°
 of longitude on each side, so weather systems are seen before they arrive. The
