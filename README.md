@@ -2,7 +2,7 @@
 
 **How I get a 10-day weather forecast on a ship that only has company email**
 
-By **John Winsome Munar (Trozovka)**, Master Mariner
+By **John Winsome Munar**, Master Mariner
 [trozovka.github.io](https://trozovka.github.io) · [GitHub](https://github.com/Trozovka)
 
 ---
@@ -499,7 +499,7 @@ GDACS (UN/EC). NHC (NOAA).
 
 ---
 
-**About the author.** John Winsome Munar (Trozovka) is a Master Mariner who
+**About the author.** John Winsome Munar is a Master Mariner who
 builds practical software for seafarers, including WX weather apps for slow
 ship internet, PocketMOB Alert (man-overboard alarm), PocketVDR (voyage data
 recorder) and OpenCPN GPS Server. More at [trozovka.github.io](https://trozovka.github.io).
