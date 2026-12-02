@@ -1,16 +1,14 @@
 # Weather by Email at Sea
 
-**How I get a 10-day weather forecast on a ship that only has company email**
+**How I get a 10-day weather forecast on a ship with email only**
 
 By **John Winsome Munar**, Master Mariner
-[trozovka.github.io](https://trozovka.github.io) · [GitHub](https://github.com/Trozovka)
+[captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka)
 
 ---
 
 This is a write-up of how I solved a real problem on board: getting a useful
-10-day forecast with isobars and wind, when the weather fax is broken, the
-charterer's weather service is unreliable, and the only link to the outside
-world is the ship's company email.
+10-day forecast with isobars and wind, when a fax chart is not always available and the only link to the outside world is the ship's email.
 
 I built a working system for my own use. The tool itself stays private. This
 page explains the ideas behind it, in enough detail that another seafarer (or a
@@ -49,9 +47,9 @@ change it when a low or a typhoon is coming.
 
 On board I had:
 
-- a weather fax receiver that was not working,
-- a weather routing service from the charterers that was late and unreliable,
-- company email on the bridge PC, and nothing else from shore,
+- a weather fax, though a fax chart is not always available at sea,
+- routing advice on board, beside which I wanted my own forecast as a second opinion,
+- email on the bridge PC, and nothing else from shore,
 - sometimes a Starlink Wi-Fi allowance of **300 MB per week** for the crew,
   which is gone fast if you open a normal weather website.
 
@@ -377,12 +375,10 @@ the estimated ship position, so a page is never confused with another day.
 
 Ship email systems often have size limits and filters. Some things that help:
 
-- **Two separate emails:** one with the GRIB files, one with the pictures. If the
-  company blocks pictures, the GRIB email still arrives.
+- **Two separate emails:** one with the GRIB files, one with the pictures. If the pictures do not get through, the GRIB email still arrives.
 - **Splitting.** If the GRIB email gets bigger than a set limit, the program
   sends each file in its own email instead of one big one.
-- **Several recipients.** I send to the ship's email and to my own email. If the
-  company system blocks it or is down, I can still read it on my phone when we
+- **Several recipients.** I send to the ship's email and to my own email. If one route is not available, I can still read it on my phone when we
   have Starlink or a local SIM.
 - **Recognisable subject lines**, so the ship's IT can allow them, and so I can
   find them.
@@ -502,7 +498,7 @@ GDACS (UN/EC). NHC (NOAA).
 **About the author.** John Winsome Munar is a Master Mariner who
 builds practical software for seafarers, including WX weather apps for slow
 ship internet, PocketMOB Alert (man-overboard alarm), PocketVDR (voyage data
-recorder) and OpenCPN GPS Server. More at [trozovka.github.io](https://trozovka.github.io).
+recorder) and OpenCPN GPS Server. More at [captainmunar.com](https://captainmunar.com).
 
 Text © 2026 John Winsome Munar. Shared under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may share and
