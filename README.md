@@ -31,7 +31,7 @@ developer helping one) can understand every part and build their own.
 13. [Getting it through the ship's email](#13-getting-it-through-the-ships-email)
 14. [Sending orders from the ship](#14-sending-orders-from-the-ship)
 15. [Reading it with no internet](#15-reading-it-with-no-internet)
-16. [Living on 300 MB a week](#16-living-on-300-mb-a-week)
+16. [Keeping the phone from wasting data](#16-keeping-the-phone-from-wasting-data)
 17. [Cost and limits](#17-cost-and-limits)
 18. [What I learned](#18-what-i-learned)
 19. [Disclaimer](#19-disclaimer)
@@ -50,11 +50,10 @@ On board I had:
 - a weather fax, though a fax chart is not always available at sea,
 - routing advice on board, beside which I wanted my own forecast as a second opinion,
 - email on the bridge PC, and nothing else from shore,
-- sometimes a Starlink Wi-Fi allowance of **300 MB per week** for the crew,
-  which is gone fast if you open a normal weather website.
+- some internet on my own phone now and then, which a normal weather website uses up quickly.
 
 Apps like Windy and Ventusky are excellent, but they need a real internet
-connection. On my ship they were useless.
+connection. At sea, with email only, they cannot be used.
 
 ## 2. What I needed
 
@@ -378,16 +377,14 @@ Ship email systems often have size limits and filters. Some things that help:
 - **Two separate emails:** one with the GRIB files, one with the pictures. If the pictures do not get through, the GRIB email still arrives.
 - **Splitting.** If the GRIB email gets bigger than a set limit, the program
   sends each file in its own email instead of one big one.
-- **Several recipients.** I send to the ship's email and to my own email. If one route is not available, I can still read it on my phone when we
-  have Starlink or a local SIM.
+- **Several recipients.** I send to the ship's email and to my own email. If one route is not available, I can still read it on my phone when my phone has a connection.
 - **Recognisable subject lines**, so the ship's IT can allow them, and so I can
   find them.
 - **Ask IT once** to allow the sender and the attachment types (.grb2, .png).
 
 ## 14. Sending orders from the ship
 
-At sea my laptop has no internet. The ship's company email runs on the bridge
-PC, and my phone has a small Starlink allowance. So the tool to write commands
+At sea my laptop has no internet. Email runs on the bridge PC, and my phone has little data to spare. So the tool to write commands
 must work **completely offline**.
 
 **The planner page.** A single HTML file that runs in any browser with no
@@ -407,7 +404,7 @@ email on the bridge PC.
 **The phone app.** On Android I wrapped the same page in a tiny app. It
 **requests no permissions at all**, not even internet. It only hands the
 finished message to the phone's email app (or the clipboard). The message is a
-few KB, so sending it over Starlink costs almost nothing.
+few KB, so sending it costs almost no data.
 
 The command code and the draft plan are saved only on that device.
 
@@ -424,10 +421,9 @@ At sea I:
 
 The chart pictures I simply look at on the phone.
 
-## 16. Living on 300 MB a week
+## 16. Keeping the phone from wasting data
 
-A tiny forecast is pointless if the phone burns the whole data allowance in the
-background. On my Android phone I use a firewall app (Rethink DNS + Firewall,
+A tiny forecast is pointless if the phone uses up its data in the background. On my Android phone I use a firewall app (Rethink DNS + Firewall,
 which needs no root) with two modes:
 
 - **At sea:** only a short list of apps may use the ship's Wi-Fi: email, a couple
@@ -446,8 +442,7 @@ Two lessons from setting this up:
   per Wi-Fi: some firewalls then treat it like mobile data and let every app
   through.
 
-The daily forecast plus charts is about 300 to 400 KB, roughly 2.5 MB a week:
-under 1% of a 300 MB allowance.
+The daily forecast plus charts is about 300 to 400 KB, roughly 2.5 MB a week.
 
 ## 17. Cost and limits
 
