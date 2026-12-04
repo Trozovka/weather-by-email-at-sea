@@ -49,7 +49,7 @@ On board I had:
 
 - a weather fax, though a fax chart is not always available at sea,
 - routing advice on board, beside which I wanted my own forecast as a second opinion,
-- email on the bridge PC, and nothing else from shore,
+- email, and nothing else from shore,
 - some internet on my own phone now and then, which a normal weather website uses up quickly.
 
 Apps like Windy and Ventusky are excellent, but they need a real internet
@@ -384,7 +384,7 @@ Ship email systems often have size limits and filters. Some things that help:
 
 ## 14. Sending orders from the ship
 
-At sea my laptop has no internet. Email runs on the bridge PC, and my phone has little data to spare. So the tool to write commands
+At sea my laptop has no internet, and my phone has little data to spare. So the tool to write commands
 must work **completely offline**.
 
 **The planner page.** A single HTML file that runs in any browser with no
@@ -398,8 +398,7 @@ internet. It has:
 
 It checks the input (minutes must be below 60, ETAs must go forward in time,
 and so on) and then either opens the email app with the message ready, or copies
-the message so I can paste it into any email program, including the company
-email on the bridge PC.
+the message so I can paste it into any email program.
 
 **The phone app.** On Android I wrapped the same page in a tiny app. It
 **requests no permissions at all**, not even internet. It only hands the
@@ -427,8 +426,7 @@ A tiny forecast is pointless if the phone uses up its data in the background. On
 which needs no root) with two modes:
 
 - **At sea:** only a short list of apps may use the ship's Wi-Fi: email, a couple
-  of browsers, my navigation and weather tools, and the few banking apps I need
-  even in the middle of the ocean. Everything else is blocked on Wi-Fi.
+  of browsers, and my navigation and weather tools. Everything else is blocked on Wi-Fi.
   Mobile data is left open for local SIM cards in port.
 - **At home:** everything is allowed, only ads and known-bad sites are blocked.
 
@@ -468,8 +466,7 @@ minutes), and a normal free email account is the mailbox.
   company" decided half of the design.
 - **Test the simplest option before building.** For many ships Saildocs alone is
   enough.
-- **Redundancy is seamanship.** Two models, two delivery routes (company email
-  and personal email), two ways to view (GRIB and pictures).
+- **Redundancy is seamanship.** Two models, two ways to view (GRIB and pictures).
 - **Keep positions out of code and logs.** The mailbox holds the state; the code
   holds no ship data.
 - **Small details bite.** Longitude conventions (0 to 360 against −180 to 180),
@@ -491,9 +488,9 @@ GDACS (UN/EC). NHC (NOAA).
 ---
 
 **About the author.** John Winsome Munar is a Master Mariner who
-builds practical software for seafarers, including WX weather apps for slow
-ship internet, PocketMOB Alert (man-overboard alarm), PocketVDR (voyage data
-recorder) and OpenCPN GPS Server. More at [captainmunar.com](https://captainmunar.com).
+builds software for seafarers, including WX weather apps for slow
+ship internet, PocketMOBAlert (man-overboard alarm), PocketVDR (voyage data
+recorder) and GPS Server for OpenCPN. More at [captainmunar.com](https://captainmunar.com).
 
 Text © 2026 John Winsome Munar. Shared under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may share and
