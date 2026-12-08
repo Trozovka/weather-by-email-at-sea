@@ -489,7 +489,7 @@ GDACS (UN/EC). NHC (NOAA).
 
 **About the author.** John Winsome Munar is a Master Mariner who
 builds software for seafarers, including WX weather apps for slow
-ship internet, PocketMOBAlert (man-overboard alarm), PocketVDR (voyage data
+ship internet, PocketVDR (voyage data
 recorder) and GPS Server for OpenCPN. More at [captainmunar.com](https://captainmunar.com).
 
 Text © 2026 John Winsome Munar. Shared under
